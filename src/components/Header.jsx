@@ -24,7 +24,7 @@ const Header = () => {
           </div>
           <div className="mt-6 flex flex-wrap gap-3 justify-center md:justify-start">
             <a className="btn-primary" href="#contact">Get in touch</a>
-            <a className="btn-secondary" href="#projects">View projects</a>
+            <a className="btn-secondary" href="#projects">View Experience</a>
           </div>
         </div>
       </div>
